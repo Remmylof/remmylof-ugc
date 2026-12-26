@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://remmylof.github.io/Remmylof/ugc-business/sitemap.xml
+Sitemap: https://remmylof.github.io/remmylof-ugc/sitemap.xml
+
+
